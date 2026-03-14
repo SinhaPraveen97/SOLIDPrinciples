@@ -1,0 +1,39 @@
+L – Liskov Substitution Principle (LSP)
+==========================================
+Simple Definition (Layman Terms)
+
+If a child class replaces a parent class, the program should still work correctly.
+
+Or simply:
+
+Subclass should behave like its parent.
+
+
+Liskov Substitution Principle says that derived classes should be replaceable with base classes without breaking functionality.
+
+One-Line Memory Trick ??
+==========================
+
+Child class should not surprise parent.
+
+Red Flag for LSP ??
+=========================
+
+If you see:
+=============
+
+Overridden method throws exception
+
+Changes base behavior
+
+Removes functionality
+
+Adds unexpected validation
+
+Possible LSP violation.
+
+
+Give a real-world example of LSP.
+====================================
+In an e-commerce system, if ShoppingCart has a Checkout method, then all derived carts must support checkout. 
+If GuestCart throws exception in checkout, it violates LSP. The fix is to separate cart and checkout interfaces so only supported carts implement checkout.

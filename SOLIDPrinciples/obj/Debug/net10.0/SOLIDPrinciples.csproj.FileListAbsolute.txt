@@ -1,0 +1,14 @@
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\bin\Debug\net10.0\SOLIDPrinciples.exe
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\bin\Debug\net10.0\SOLIDPrinciples.deps.json
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\bin\Debug\net10.0\SOLIDPrinciples.runtimeconfig.json
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\bin\Debug\net10.0\SOLIDPrinciples.dll
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\bin\Debug\net10.0\SOLIDPrinciples.pdb
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\obj\Debug\net10.0\SOLIDPrinciples.GeneratedMSBuildEditorConfig.editorconfig
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\obj\Debug\net10.0\SOLIDPrinciples.AssemblyInfoInputs.cache
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\obj\Debug\net10.0\SOLIDPrinciples.AssemblyInfo.cs
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\obj\Debug\net10.0\SOLIDPrinciples.csproj.CoreCompileInputs.cache
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\obj\Debug\net10.0\SOLIDPrinciples.dll
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\obj\Debug\net10.0\refint\SOLIDPrinciples.dll
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\obj\Debug\net10.0\SOLIDPrinciples.pdb
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\obj\Debug\net10.0\SOLIDPrinciples.genruntimeconfig.cache
+D:\Interview Prep 2026\SOLIDPrinciples\SOLIDPrinciples\obj\Debug\net10.0\ref\SOLIDPrinciples.dll

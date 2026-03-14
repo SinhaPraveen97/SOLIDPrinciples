@@ -1,0 +1,14 @@
+Definition (Simple Words)
+
+High-level modules should not depend on low-level modules.
+Both should depend on abstractions.
+
+And:
+
+Abstractions should not depend on details.
+Details should depend on abstractions.
+
+In easy language:
+
+?? Don’t depend on concrete classes.
+?? Depend on interfaces.
